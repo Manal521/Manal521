@@ -1,24 +1,39 @@
+
 <h3>Hi, I'm Manal Mansoor!</h3>
 
 <strong>Frontend Developer | BS Computer Science Student</strong>
 
 <p>I'm a Computer Science student passionate about web development, programming, and emerging technologies.</p>
 
-<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="500" alt="Manal's animated avatar"/>
+<table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td width="60%" valign="top">
 
-<p><strong><big>About Me</big></strong></p>
+<h2>About Me</h2>
 <hr width="50%" align="left">
 
-Frontend Developer specializing in responsive web development and user-friendly interfaces.
+<p>Frontend Developer specializing in responsive web development and user-friendly interfaces.</p>
 
-- Develop responsive websites using HTML, CSS and JavaScript.
-- Work with Java, Python and MySQL.
-- Build functional and visually structured web interfaces.
-- Explore Artificial Intelligence and modern web technologies.
-- Focus on clean code, usability and practical solutions.
+<ul>
+<li>Develop responsive websites using HTML, CSS and JavaScript.</li>
+<li>Work with Java, Python and MySQL.</li>
+<li>Build functional and visually structured web interfaces.</li>
+<li>Explore Artificial Intelligence and modern web technologies.</li>
+<li>Focus on clean code, usability and practical solutions.</li>
+</ul>
 
-<p><strong><big>Technical Skills</big></strong></p>
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" alt="Manal's animated avatar"/>
+
+</td>
+</tr>
+</table>
+
+<h2>Technical Skills</h2>
 <hr width="50%" align="left">
+
 
 **Frontend Development**
 
