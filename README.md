@@ -6,7 +6,8 @@
 
 <img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="500" alt="Manal's animated avatar"/>
 
-## About Me
+<p><strong><big>About Me</big></strong></p>
+<hr width="50%" align="left">
 
 Frontend Developer specializing in responsive web development and user-friendly interfaces.
 
@@ -16,7 +17,8 @@ Frontend Developer specializing in responsive web development and user-friendly 
 - Explore Artificial Intelligence and modern web technologies.
 - Focus on clean code, usability and practical solutions.
 
-## Technical Skills
+<p><strong><big>Technical Skills</big></strong></p>
+<hr width="50%" align="left">
 
 **Frontend Development**
 
