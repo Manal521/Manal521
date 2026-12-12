@@ -14,9 +14,6 @@ I'm a Computer Science student passionate about web development, programming, an
 
 ### 🛠️ Technical Skills
 
-
-### 🛠️ Technical Skills
-
 **Frontend Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -47,8 +44,4 @@ I'm a Computer Science student passionate about web development, programming, an
 ---
 
 *Always learning, building, and growing.*
-
-**Database**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
