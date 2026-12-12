@@ -5,11 +5,9 @@
 
 <p>I'm a Computer Science student passionate about web development, programming, and emerging technologies.</p>
 
-<table border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td width="60%" valign="top">
+<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" alt="Manal's animated avatar"/>
 
-<h2>About Me</h2>
+<h3>About Me</h3>
 <hr width="50%" align="left">
 
 <p>Frontend Developer specializing in responsive web development and user-friendly interfaces.</p>
@@ -22,16 +20,7 @@
 <li>Focus on clean code, usability and practical solutions.</li>
 </ul>
 
-</td>
-<td width="40%" align="center" valign="middle">
-
-<img src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" alt="Manal's animated avatar"/>
-
-</td>
-</tr>
-</table>
-
-<h2>Technical Skills</h2>
+<h3>Technical Skills</h3>
 <hr width="50%" align="left">
 
 
