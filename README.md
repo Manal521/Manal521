@@ -1,5 +1,6 @@
 
-<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="280" alt="Manal's animated avatar"/>
+<img align="right" src="./manal-avatar-transparent.gif" width="400" alt="Manal's animated avatar"/>
+
 
 <h3>Hi, I'm Manal Mansoor!</h3>
 
