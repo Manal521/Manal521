@@ -1,5 +1,4 @@
 
-<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" vspace="80" alt="Manal's animated avatar"/>
 
 <h3>Hi, I'm Manal Mansoor!</h3>
 
@@ -14,6 +13,10 @@
 - 🌱 Continuously learning and improving my programming skills
 - 🤖 Interested in Artificial Intelligence and Technology
 - 🎯 Focused on building practical projects and gaining experience
+
+
+<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" alt="Manal's animated avatar"/>
+
 
 ### 🛠️ Technical Skills
 
