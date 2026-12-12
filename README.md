@@ -6,10 +6,6 @@
 <strong>Frontend Developer | BS Computer Science Student</strong>
 
 <p>I'm a Computer Science student passionate about web development, programming, and emerging technologies.</p>
-<img width="439" height="390" alt="manal-avatar-transparent (1)" src="https://github.com/user-attachments/assets/7052e2b9-8727-498c-8e7f-5df9115688d7" />
-
-
-
 
 ### 👩‍💻 About Me
 
