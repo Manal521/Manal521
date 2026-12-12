@@ -41,9 +41,17 @@ Frontend Developer specializing in responsive web development and user-friendly 
 - Python Programming
 - Practical Web Development
 
-### 📫 Connect With Me
 
-- GitHub: https://github.com/Manal521
+<h2>Connect With Me</h2>
+
+<a href="https://www.linkedin.com/in/manal-mansoor-24395a311/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://github.com/Manal521" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
 
 ---
 
