@@ -8,9 +8,9 @@
 
 
 
-<img align="right" src="https://github.<div align="right">
-<img src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" alt="Manal's animated avatar"/>
-</div>
+
+<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" alt="Manal's animated avatar"/>
+
 
 ### 👩‍💻 About Me
 
