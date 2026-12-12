@@ -7,7 +7,7 @@
 <img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="500" alt="Manal's animated avatar"/>
 
 <p><strong><big>About Me</big></strong></p>
-<hr width="55%" align="left">
+<hr width="52%" align="left">
 
 Frontend Developer specializing in responsive web development and user-friendly interfaces.
 
