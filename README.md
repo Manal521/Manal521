@@ -1,3 +1,4 @@
+<img width="439" height="390" alt="manal-avatar gif" src="https://github.com/user-attachments/assets/495847e2-924b-4c08-8b2a-82e28f1ec860" />
 # Hi, I'm MANAL MANSOOR! 👋
 
 ### Frontend Developer | BS Computer Science Student
