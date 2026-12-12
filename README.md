@@ -1,29 +1,22 @@
-
-
 <h3>Hi, I'm Manal Mansoor!</h3>
 
 <strong>Frontend Developer | BS Computer Science Student</strong>
 
 <p>I'm a Computer Science student passionate about web development, programming, and emerging technologies.</p>
 
+<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="500" alt="Manal's animated avatar"/>
 
+## About Me
 
+Frontend Developer specializing in responsive web development and user-friendly interfaces.
 
-<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" alt="Manal's animated avatar"/>
+- Develop responsive websites using HTML, CSS and JavaScript.
+- Work with Java, Python and MySQL.
+- Build functional and visually structured web interfaces.
+- Explore Artificial Intelligence and modern web technologies.
+- Focus on clean code, usability and practical solutions.
 
-
-
-### 👩‍💻 About Me
-
-- 🎓 BS Computer Science Student
-- 💻 Interested in Frontend Web Development
-- 🌱 Continuously learning and improving my programming skills
-- 🤖 Interested in Artificial Intelligence and Technology
-- 🎯 Focused on building practical projects and gaining experience
-
-
-
-### 🛠️ Technical Skills
+## Technical Skills
 
 **Frontend Development**
 
