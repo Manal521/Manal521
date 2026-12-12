@@ -1,22 +1,13 @@
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+<img align="right" src="./manal-avatar-transparent.gif" width="280" alt="Manal's animated avatar"/>
 
-<h1>Hi, I'm Manal Mansoor!</h1>
+<h3>Hi, I'm Manal Mansoor!</h3>
 
-<h3>Frontend Developer | BS Computer Science Student</h3>
+<strong>Frontend Developer | BS Computer Science Student</strong>
 
 <p>I'm a Computer Science student passionate about web development, programming, and emerging technologies.</p>
+<img width="439" height="390" alt="manal-avatar-transparent" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" />
 
-</td>
-<td width="35%" align="right" valign="middle">
-
-<img src="https://github.com/user-attachments/assets/495847e2-924b-4c08-8b2a-82e28f1ec860" width="220" alt="Manal's animated avatar"/>
-
-</td>
-</tr>
-</table>
 
 
 ### 👩‍💻 About Me
