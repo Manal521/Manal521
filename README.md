@@ -1,6 +1,23 @@
 <img width="439" height="390" alt="manal-avatar gif" src="https://github.com/user-attachments/assets/495847e2-924b-4c08-8b2a-82e28f1ec860" />
 
-<img align="right" src="./manal-avatar.gif" width="220" alt="Manal's animated avatar"/>
+
+<table>
+<tr>
+<td valign="middle" width="65%">
+
+# Hi, I'm Manal Mansoor!
+
+### Frontend Developer | BS Computer Science Student
+
+</td>
+<td width="35%" align="right">
+
+<img src="./manal-avatar.gif" width="220" alt="Manal's avatar"/>
+
+</td>
+</tr>
+</table>
+
 
 
 # Hi, I'm MANAL MANSOOR! 👋
