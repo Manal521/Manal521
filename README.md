@@ -33,15 +33,6 @@ Frontend Developer specializing in responsive web development and user-friendly 
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-
-### 📚 Currently Learning
-
-- Advanced JavaScript
-- Responsive Web Design
-- Python Programming
-- Practical Web Development
-
-
 <h2>Connect With Me</h2>
 
 <a href="https://www.linkedin.com/in/manal-mansoor-24395a311/" target="_blank">
