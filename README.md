@@ -5,7 +5,7 @@
 
 <p>I'm a Computer Science student passionate about web development, programming, and emerging technologies.</p>
 
-<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="400" alt="Manal's animated avatar"/>
+<img align="right" src="https://github.com/user-attachments/assets/fe188641-769d-4577-9758-c2a0a0a46ee2" width="500" alt="Manal's animated avatar"/>
 
 <h3>About Me</h3>
 <hr width="50%" align="left">
